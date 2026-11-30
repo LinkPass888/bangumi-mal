@@ -44,8 +44,8 @@
 "begin": "2007-11-30T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 2593,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第一章 俯瞰风景",
 "title_native": "劇場版 空の境界 第一章 俯瞰風景"
 },
@@ -1424,8 +1424,8 @@
 "begin": "2008-05-23T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 4280,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第四章 伽蓝之洞",
 "title_native": "劇場版 空の境界 第四章 伽藍の洞"
 },
@@ -1434,8 +1434,8 @@
 "begin": "2008-02-08T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 3783,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第三章 痛觉残留",
 "title_native": "劇場版 空の境界 第三章 痛覚残留"
 },
@@ -1624,8 +1624,8 @@
 "begin": "2007-12-28T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 3782,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第二章 杀人考察（前）",
 "title_native": "劇場版 空の境界 第二章 殺人考察(前)"
 },
@@ -2784,8 +2784,8 @@
 "begin": "2008-08-15T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 4282,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第五章 矛盾螺旋",
 "title_native": "劇場版 空の境界 第五章 矛盾螺旋"
 },
@@ -5354,8 +5354,8 @@
 "begin": "2008-12-19T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 5204,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第六章 忘却录音",
 "title_native": "劇場版 空の境界 第六章 忘却録音"
 },
@@ -8245,8 +8245,8 @@
 "begin": "2009-08-07T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 5205,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 第七章 杀人考察（后）",
 "title_native": "劇場版 空の境界 第七章 殺人考察(後)"
 },
@@ -17455,8 +17455,8 @@
 "begin": "2010-12-17T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
-"source": "both",
+"mal_id": 6954,
+"source": "bangumi-data",
 "title_cn": "剧场版 空之境界 终章 空之境界",
 "title_native": "劇場版 空の境界 終章 空の境界"
 },
@@ -21047,7 +21047,7 @@
 "conflict": false,
 "mal_id": 8687,
 "source": "both",
-"title_cn": "哆啦A梦 水田版",
+"title_cn": "哆啦A梦",
 "title_native": "ドラえもん"
 },
 {
@@ -21547,7 +21547,7 @@
 "conflict": false,
 "mal_id": 435,
 "source": "both",
-"title_cn": "魔法骑士雷阿斯 (1994)",
+"title_cn": "魔法骑士雷阿斯",
 "title_native": "魔法騎士レイアース"
 },
 {
@@ -39699,6 +39699,16 @@
 "source": "extlinker",
 "title_cn": "傀儡公主",
 "title_native": "からくりの君"
+},
+{
+"bangumi_id": 55024,
+"begin": "1993-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": 6090,
+"source": "extlinker",
+"title_cn": "红狼",
+"title_native": "紅狼"
 },
 {
 "bangumi_id": 55032,
@@ -96717,7 +96727,7 @@
 "conflict": false,
 "mal_id": 744,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "麻烦巧克力",
 "title_native": "トラブルチョコレート"
 },
 {
@@ -122968,7 +122978,7 @@
 "mal_id": null,
 "source": "extlinker",
 "title_cn": "大力鼠的吉普赛生活",
-"title_native": "Mighty Mouse in Gypsy Life"
+"title_native": "Gypsy Life"
 },
 {
 "bangumi_id": 241708,
@@ -193173,7 +193183,7 @@
 },
 {
 "bangumi_id": 441192,
-"begin": null,
+"begin": "1995-05",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -196043,7 +196053,7 @@
 },
 {
 "bangumi_id": 449352,
-"begin": "2026-11",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 62748,
@@ -198158,8 +198168,8 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": "非人哉 玄青篇",
-"title_native": "非人哉 玄青篇"
+"title_cn": "非人哉 第三季 25-36集",
+"title_native": "非人哉 第三季 Part.3"
 },
 {
 "bangumi_id": 453311,
@@ -201113,7 +201123,7 @@
 },
 {
 "bangumi_id": 461515,
-"begin": "2022-10",
+"begin": "2022-11",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -207213,7 +207223,7 @@
 },
 {
 "bangumi_id": 478555,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 57990,
@@ -213226,7 +213236,7 @@
 "begin": "2024-04",
 "broadcast": null,
 "conflict": false,
-"mal_id": 58746,
+"mal_id": 53356,
 "source": "extlinker",
 "title_cn": "末日列车去哪里？迷你动画",
 "title_native": "わんわんトレインどこへいく？"
@@ -213613,7 +213623,7 @@
 },
 {
 "bangumi_id": 494044,
-"begin": "2025-08",
+"begin": "2025-08-21T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
 "mal_id": 58837,
@@ -217188,7 +217198,7 @@
 "conflict": false,
 "mal_id": 59204,
 "source": "both",
-"title_cn": "魔法骑士雷阿斯 (2026)",
+"title_cn": "魔法骑士雷阿斯",
 "title_native": "魔法騎士レイアース"
 },
 {
@@ -224423,7 +224433,7 @@
 },
 {
 "bangumi_id": 523074,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 60253,
@@ -224788,7 +224798,7 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": "冰川时代6：熔岩危机",
+"title_cn": "冰川时代6：火山大冒险",
 "title_native": "Ice Age: Boiling Point"
 },
 {
@@ -239233,7 +239243,7 @@
 },
 {
 "bangumi_id": 561258,
-"begin": null,
+"begin": "2026-03",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -239803,13 +239813,13 @@
 },
 {
 "bangumi_id": 562144,
-"begin": null,
+"begin": "2026-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
-"title_native": "三体短篇集"
+"title_cn": "三体短篇集：平行之境",
+"title_native": "三体短篇集：平行之境"
 },
 {
 "bangumi_id": 562145,
@@ -244308,8 +244318,8 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
-"title_native": "灵笼 第二季 特别篇"
+"title_cn": "灵笼：落子无悔",
+"title_native": "灵笼：落子无悔"
 },
 {
 "bangumi_id": 575220,
@@ -244783,7 +244793,7 @@
 },
 {
 "bangumi_id": 576533,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 62188,
@@ -245933,7 +245943,7 @@
 },
 {
 "bangumi_id": 579425,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 62311,
@@ -249766,7 +249776,7 @@
 "begin": "2009-08",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
+"mal_id": 14069,
 "source": "extlinker",
 "title_cn": null,
 "title_native": "新宿シンちゃん よいこの交通安全"
@@ -253453,7 +253463,7 @@
 },
 {
 "bangumi_id": 609035,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 62978,
@@ -253953,8 +253963,8 @@
 },
 {
 "bangumi_id": 612608,
-"begin": "2026-11-05T16:00:00.000Z",
-"broadcast": "R/2026-11-05T16:00:00.000Z/P7D",
+"begin": "2026-11-05T12:00:00.000Z",
+"broadcast": "R/2026-11-05T12:00:00.000Z/P7D",
 "conflict": false,
 "mal_id": 63045,
 "source": "both",
@@ -255473,7 +255483,7 @@
 },
 {
 "bangumi_id": 616760,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 63139,
@@ -256723,7 +256733,7 @@
 },
 {
 "bangumi_id": 619614,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 63256,
@@ -256983,12 +256993,12 @@
 },
 {
 "bangumi_id": 620676,
-"begin": null,
+"begin": "2026-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "西游记之真假美猴王",
 "title_native": "西游记之真假美猴王"
 },
 {
@@ -257067,7 +257077,7 @@
 "broadcast": "R/2026-10-11T14:30:00.000Z/P7D",
 "conflict": false,
 "mal_id": 63292,
-"source": "extlinker",
+"source": "both",
 "title_cn": "和没有信徒的女神大人一起攻略异世界",
 "title_native": "信者ゼロの女神サマと始める異世界攻略"
 },
@@ -268888,8 +268898,8 @@
 "conflict": false,
 "mal_id": 63960,
 "source": "extlinker",
-"title_cn": "绯弹的亚里亚 新作短篇动画",
-"title_native": "緋弾のアリア 新作ショートアニメ"
+"title_cn": "绯弹的亚里亚 Corto",
+"title_native": "緋弾のアリア Corto"
 },
 {
 "bangumi_id": 641486,
@@ -269153,7 +269163,7 @@
 },
 {
 "bangumi_id": 642052,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 63970,
@@ -281363,11 +281373,11 @@
 },
 {
 "bangumi_id": 661692,
-"begin": "2026-11",
+"begin": "2026-11-25T16:00:00.000Z",
 "broadcast": null,
 "conflict": false,
 "mal_id": 64459,
-"source": "extlinker",
+"source": "both",
 "title_cn": "愚者之夜",
 "title_native": "フールナイト"
 },
@@ -281813,7 +281823,7 @@
 },
 {
 "bangumi_id": 662388,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 64439,
@@ -282083,12 +282093,12 @@
 },
 {
 "bangumi_id": 662683,
-"begin": null,
+"begin": "2026-11",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "傲风",
 "title_native": "傲风"
 },
 {
@@ -282349,7 +282359,7 @@
 "mal_id": 64463,
 "source": "extlinker",
 "title_cn": "欢迎来到实力至上主义的教室 第五季",
-"title_native": "ようこそ実力至上主義の教室へ 5th Season"
+"title_native": "ようこそ実力至上主義の教室へ 5th Season 2年生編2学期＜前半＞"
 },
 {
 "bangumi_id": 663400,
@@ -282383,7 +282393,7 @@
 },
 {
 "bangumi_id": 663439,
-"begin": null,
+"begin": "2027-02",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -284663,12 +284673,12 @@
 },
 {
 "bangumi_id": 673860,
-"begin": null,
+"begin": "2026-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "凹凸世界·新生 重负赛场篇",
 "title_native": "凹凸世界·新生 第二篇章 重负赛场"
 },
 {
@@ -288733,10 +288743,10 @@
 },
 {
 "bangumi_id": 702455,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
+"mal_id": 65053,
 "source": "extlinker",
 "title_cn": "新美味大挑战",
 "title_native": "新 美味しんぼ"
@@ -288833,10 +288843,10 @@
 },
 {
 "bangumi_id": 704706,
-"begin": null,
+"begin": "2026-11",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
+"mal_id": 65485,
 "source": "extlinker",
 "title_cn": null,
 "title_native": "おはスタ第五学園"
@@ -293486,7 +293496,7 @@
 "begin": "2026-11",
 "broadcast": null,
 "conflict": false,
-"mal_id": 65446,
+"mal_id": 65444,
 "source": "extlinker",
 "title_cn": "『OROCHI -Seventh Echoes-』试播片",
 "title_native": "『オロチ -Seventh Echoes-』パイロット映像"
@@ -293510,5 +293520,1235 @@
 "source": "extlinker",
 "title_cn": null,
 "title_native": "パッチンして!おばあちゃん"
+},
+{
+"bangumi_id": 721707,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "楚汉传奇"
+},
+{
+"bangumi_id": 723204,
+"begin": "2026-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": 65422,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "ワンダリングメイト"
+},
+{
+"bangumi_id": 723817,
+"begin": "2026-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "泰迪熊",
+"title_native": "Ted: The Animated Series"
+},
+{
+"bangumi_id": 724203,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": 65468,
+"source": "extlinker",
+"title_cn": "Project Moon 十周年纪念动画",
+"title_native": "Project Moon 10th Anniversary Animation"
+},
+{
+"bangumi_id": 724223,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "継母だけど娘が可愛すぎる"
+},
+{
+"bangumi_id": 726223,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "XYZ"
+},
+{
+"bangumi_id": 726226,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Dance Chromatic"
+},
+{
+"bangumi_id": 726868,
+"begin": "2019-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "2233娘之日常",
+"title_native": "2233娘之日常"
+},
+{
+"bangumi_id": 726875,
+"begin": "2026-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "大主宰 年番3",
+"title_native": "大主宰 年番3"
+},
+{
+"bangumi_id": 726919,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "食南之徒",
+"title_native": "食南之徒"
+},
+{
+"bangumi_id": 726922,
+"begin": "2022-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Aquadonk Side Pieces"
+},
+{
+"bangumi_id": 727596,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 65494,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "地元のいじめっ子達に仕返ししようとしたら、別の戦いが始まった。"
+},
+{
+"bangumi_id": 728628,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Duel Masters LOST ～失楽の訣闘～"
+},
+{
+"bangumi_id": 728630,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "BanG Dream! YUME∞MITA 新作动画",
+"title_native": "バンドリ！ ゆめ∞みた 新作アニメーション"
+},
+{
+"bangumi_id": 728631,
+"begin": "2017-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "艾特熊和赛娜鼠：冬日篇",
+"title_native": "Ernest et Célestine en hiver"
+},
+{
+"bangumi_id": 729317,
+"begin": "2024-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "原宇宙放映节"
+},
+{
+"bangumi_id": 729962,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "现在多闻君是哪一面!? 第二季",
+"title_native": "多聞くん今どっち！？第2期"
+},
+{
+"bangumi_id": 731087,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "小蝴蝶小披风",
+"title_native": "小蝴蝶小披風"
+},
+{
+"bangumi_id": 731508,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "魔法使之夜 续篇",
+"title_native": "魔法使いの夜　続編"
+},
+{
+"bangumi_id": 731509,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "《蓝色星原：旅谣》公测动画短片"
+},
+{
+"bangumi_id": 731730,
+"begin": "2015-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": 31505,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "GO! SAMURAI"
+},
+{
+"bangumi_id": 731754,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "靠死亡游戏混饭吃。 续篇",
+"title_native": "死亡遊戯で飯を食う。 続編"
+},
+{
+"bangumi_id": 731775,
+"begin": "2000-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "风筝 国际版",
+"title_native": "A KITE INTERNATIONAL VERSION"
+},
+{
+"bangumi_id": 732192,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "その者。のちに…"
+},
+{
+"bangumi_id": 732312,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "大招",
+"title_native": "大招"
+},
+{
+"bangumi_id": 732415,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "蓝溪镇"
+},
+{
+"bangumi_id": 732510,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "偷偷藏不住"
+},
+{
+"bangumi_id": 732521,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "夜心",
+"title_native": "夜心"
+},
+{
+"bangumi_id": 732522,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "白金高塔"
+},
+{
+"bangumi_id": 732555,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "时光代理人 第三季 Part 2",
+"title_native": "时光代理人Ⅲ Part Two"
+},
+{
+"bangumi_id": 732612,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "将夜 贰"
+},
+{
+"bangumi_id": 732666,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "大道朝天 第二季",
+"title_native": "大道朝天 贰"
+},
+{
+"bangumi_id": 733768,
+"begin": "2004-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "次强音 国际版",
+"title_native": "MEZZO FORTE International Version"
+},
+{
+"bangumi_id": 733809,
+"begin": "2026-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Vikings Versus Cannibals"
+},
+{
+"bangumi_id": 733982,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Landscape"
+},
+{
+"bangumi_id": 733984,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Simulacro"
+},
+{
+"bangumi_id": 733985,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Heliografía"
+},
+{
+"bangumi_id": 734047,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "ざまぁみろ、屑"
+},
+{
+"bangumi_id": 734059,
+"begin": "2024-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "インターチェンジ"
+},
+{
+"bangumi_id": 734067,
+"begin": "1987-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse: The New Adventures"
+},
+{
+"bangumi_id": 734068,
+"begin": "1988-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse: The New Adventures Season 2"
+},
+{
+"bangumi_id": 734069,
+"begin": "1979-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The New Adventures of Mighty Mouse and Heckle & Jeckle"
+},
+{
+"bangumi_id": 734071,
+"begin": "1942-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Mouse of Tomorrow"
+},
+{
+"bangumi_id": 734073,
+"begin": "1942-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Frankenstein's Cat"
+},
+{
+"bangumi_id": 734074,
+"begin": "1943-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "He Dood It Again"
+},
+{
+"bangumi_id": 734075,
+"begin": "1943-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Pandora's Box"
+},
+{
+"bangumi_id": 734076,
+"begin": "1943-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Super Mouse Rides Again"
+},
+{
+"bangumi_id": 734077,
+"begin": "1943-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Down with Cats"
+},
+{
+"bangumi_id": 734078,
+"begin": "1943-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Lion and the Mouse"
+},
+{
+"bangumi_id": 734079,
+"begin": "1944-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Wreck of the Hesperus"
+},
+{
+"bangumi_id": 734080,
+"begin": "1944-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Champion of Justice"
+},
+{
+"bangumi_id": 734081,
+"begin": "1944-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse Meets Jekyll and Hyde Cat"
+},
+{
+"bangumi_id": 734082,
+"begin": "1944-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Eliza on the Ice"
+},
+{
+"bangumi_id": 734083,
+"begin": "1944-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Wolf! Wolf!"
+},
+{
+"bangumi_id": 734084,
+"begin": "1944-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Green Line"
+},
+{
+"bangumi_id": 734086,
+"begin": "1944-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse and the Two Barbers"
+},
+{
+"bangumi_id": 734088,
+"begin": "1944-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Sultan's Birthday"
+},
+{
+"bangumi_id": 734089,
+"begin": "1944-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "At the Circus"
+},
+{
+"bangumi_id": 734090,
+"begin": "1945-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse and the Pirates"
+},
+{
+"bangumi_id": 734092,
+"begin": "1945-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Port of Missing Mice"
+},
+{
+"bangumi_id": 734093,
+"begin": "1945-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Raiding the Raiders"
+},
+{
+"bangumi_id": 734094,
+"begin": "1945-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse and the Kilkenny Cats"
+},
+{
+"bangumi_id": 734096,
+"begin": "1945-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Silver Streak"
+},
+{
+"bangumi_id": 734097,
+"begin": "1945-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse and the Wolf"
+},
+{
+"bangumi_id": 734098,
+"begin": "1945-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse Meets Bad Bill Bunion"
+},
+{
+"bangumi_id": 734099,
+"begin": "1945-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Krakatoa"
+},
+{
+"bangumi_id": 734100,
+"begin": "1946-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Svengali's Cat"
+},
+{
+"bangumi_id": 734101,
+"begin": "1946-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Wicked Wolf"
+},
+{
+"bangumi_id": 734102,
+"begin": "1946-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "My Old Kentucky Home"
+},
+{
+"bangumi_id": 734103,
+"begin": "1946-05",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Throwing the Bull"
+},
+{
+"bangumi_id": 734104,
+"begin": "1946-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Johnstown Flood"
+},
+{
+"bangumi_id": 734105,
+"begin": "1946-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Trojan Horse"
+},
+{
+"bangumi_id": 734107,
+"begin": "1946-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Winning the West"
+},
+{
+"bangumi_id": 734108,
+"begin": "1946-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Electronic Mouse Trap"
+},
+{
+"bangumi_id": 734109,
+"begin": "1946-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Jail Break"
+},
+{
+"bangumi_id": 734110,
+"begin": "1946-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Crackpot King"
+},
+{
+"bangumi_id": 734111,
+"begin": "1946-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse and the Hep Cat"
+},
+{
+"bangumi_id": 734113,
+"begin": "1947-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Crying Wolf"
+},
+{
+"bangumi_id": 734114,
+"begin": "1947-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Dead End Cats"
+},
+{
+"bangumi_id": 734115,
+"begin": "1947-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Aladdin's Lamp"
+},
+{
+"bangumi_id": 734117,
+"begin": "1947-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Sky Is Falling"
+},
+{
+"bangumi_id": 734118,
+"begin": "1947-05",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse Meets Deadeye Dick"
+},
+{
+"bangumi_id": 734119,
+"begin": "1947-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "A Date for Dinner"
+},
+{
+"bangumi_id": 734120,
+"begin": "1947-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The First Snow"
+},
+{
+"bangumi_id": 734121,
+"begin": "1947-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "A Fight to the Finish"
+},
+{
+"bangumi_id": 734122,
+"begin": "1947-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Swiss Cheese Family Robinson"
+},
+{
+"bangumi_id": 734124,
+"begin": "1947-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Lazy Little Beaver"
+},
+{
+"bangumi_id": 734125,
+"begin": "1948-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mighty Mouse and the Magician"
+},
+{
+"bangumi_id": 734126,
+"begin": "1948-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Feudin' Hillbillies"
+},
+{
+"bangumi_id": 734128,
+"begin": "1948-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Witch's Cat"
+},
+{
+"bangumi_id": 734129,
+"begin": "1948-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Loves Labor Won"
+},
+{
+"bangumi_id": 734130,
+"begin": "1948-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Triple Trouble"
+},
+{
+"bangumi_id": 734131,
+"begin": "1948-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Magic Slipper"
+},
+{
+"bangumi_id": 734132,
+"begin": "1948-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Mysterious Stranger"
+},
+{
+"bangumi_id": 734136,
+"begin": "1948-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Racket Buster"
+},
+{
+"bangumi_id": 734147,
+"begin": "1949-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "A Cold Romance"
+},
+{
+"bangumi_id": 734148,
+"begin": "1949-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Catnip Gang"
+},
+{
+"bangumi_id": 734149,
+"begin": "1949-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Perils of Pearl Pureheart"
+},
+{
+"bangumi_id": 734150,
+"begin": "1949-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Stop, Look and Listen"
+},
+{
+"bangumi_id": 734152,
+"begin": "1950-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Comic Book Land"
+},
+{
+"bangumi_id": 734153,
+"begin": "1950-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Anti-Cats"
+},
+{
+"bangumi_id": 734154,
+"begin": "1950-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Law and Order"
+},
+{
+"bangumi_id": 734155,
+"begin": "1950-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Beauty on the Beach"
+},
+{
+"bangumi_id": 734156,
+"begin": "1950-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Mother Goose's Birthday Party"
+},
+{
+"bangumi_id": 734157,
+"begin": "1951-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Sunny Italy"
+},
+{
+"bangumi_id": 734158,
+"begin": "1951-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Goons from the Moon"
+},
+{
+"bangumi_id": 734159,
+"begin": "1951-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Injun Trouble"
+},
+{
+"bangumi_id": 734160,
+"begin": "1951-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "A Swiss Miss"
+},
+{
+"bangumi_id": 734161,
+"begin": "1951-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "A Cat's Tale"
+},
+{
+"bangumi_id": 734162,
+"begin": "1952-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Prehistoric Perils"
+},
+{
+"bangumi_id": 734163,
+"begin": "1952-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Happy Holland"
+},
+{
+"bangumi_id": 734164,
+"begin": "1952-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Hansel and Gretel"
+},
+{
+"bangumi_id": 734165,
+"begin": "1953-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "A Soapy Opera"
+},
+{
+"bangumi_id": 734166,
+"begin": "1953-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Hero for a Day"
+},
+{
+"bangumi_id": 734168,
+"begin": "1953-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Hot Rods"
+},
+{
+"bangumi_id": 734169,
+"begin": "1953-07",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "When Mousehood Was in Flower"
+},
+{
+"bangumi_id": 734170,
+"begin": "1954-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Spare the Rod"
+},
+{
+"bangumi_id": 734171,
+"begin": "1954-03",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Helpless Hippo"
+},
+{
+"bangumi_id": 734173,
+"begin": "1954-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Reformed Wolf"
+},
+{
+"bangumi_id": 734174,
+"begin": "1959-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Outer Space Visitor"
+},
+{
+"bangumi_id": 734175,
+"begin": "1960-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "The Mysterious Package"
+},
+{
+"bangumi_id": 734176,
+"begin": "1961-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Cat Alarm"
+},
+{
+"bangumi_id": 734197,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 61074,
+"source": "extlinker",
+"title_cn": "愤怒的大地",
+"title_native": "怒りの大地"
 }
 ]
