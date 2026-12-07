@@ -45,7 +45,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 2593,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第一章 俯瞰风景",
 "title_native": "劇場版 空の境界 第一章 俯瞰風景"
 },
@@ -1425,7 +1425,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 4280,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第四章 伽蓝之洞",
 "title_native": "劇場版 空の境界 第四章 伽藍の洞"
 },
@@ -1435,7 +1435,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 3783,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第三章 痛觉残留",
 "title_native": "劇場版 空の境界 第三章 痛覚残留"
 },
@@ -1625,7 +1625,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 3782,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第二章 杀人考察（前）",
 "title_native": "劇場版 空の境界 第二章 殺人考察(前)"
 },
@@ -2785,7 +2785,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 4282,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第五章 矛盾螺旋",
 "title_native": "劇場版 空の境界 第五章 矛盾螺旋"
 },
@@ -5355,7 +5355,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 5204,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第六章 忘却录音",
 "title_native": "劇場版 空の境界 第六章 忘却録音"
 },
@@ -8067,7 +8067,7 @@
 "conflict": false,
 "mal_id": 6050,
 "source": "both",
-"title_cn": "魔法老师涅吉！～另一个世界～",
+"title_cn": "魔法老师涅吉! ～另一个世界～",
 "title_native": "魔法先生ネギま! ～もうひとつの世界～"
 },
 {
@@ -8246,7 +8246,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 5205,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 第七章 杀人考察（后）",
 "title_native": "劇場版 空の境界 第七章 殺人考察(後)"
 },
@@ -17456,7 +17456,7 @@
 "broadcast": null,
 "conflict": false,
 "mal_id": 6954,
-"source": "bangumi-data",
+"source": "both",
 "title_cn": "剧场版 空之境界 终章 空之境界",
 "title_native": "劇場版 空の境界 終章 空の境界"
 },
@@ -17612,7 +17612,7 @@
 },
 {
 "bangumi_id": 11745,
-"begin": "2011-01",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 44786,
@@ -20137,7 +20137,7 @@
 "conflict": false,
 "mal_id": 4188,
 "source": "both",
-"title_cn": "魔法老师涅吉！～白之翼 ALA ALBA～",
+"title_cn": "魔法老师涅吉! ～白之翼 ALA ALBA～",
 "title_native": "魔法先生ネギま! ～白き翼 ALA ALBA～"
 },
 {
@@ -52377,7 +52377,7 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": "天元突破 Parallel Works",
+"title_cn": "天元突破 平行作品",
 "title_native": "グレパラ 〜グレンラガン パラレルワークス〜"
 },
 {
@@ -52407,7 +52407,7 @@
 "conflict": false,
 "mal_id": 8348,
 "source": "extlinker",
-"title_cn": "天元突破 Parallel Works 2",
+"title_cn": "天元突破 平行作品2",
 "title_native": "グレンラガン パラレルワークス2"
 },
 {
@@ -67257,7 +67257,7 @@
 "conflict": false,
 "mal_id": 27787,
 "source": "both",
-"title_cn": "伪恋：",
+"title_cn": "伪恋:",
 "title_native": "ニセコイ:"
 },
 {
@@ -68802,7 +68802,7 @@
 },
 {
 "bangumi_id": 117490,
-"begin": "2003-06",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -77492,7 +77492,7 @@
 },
 {
 "bangumi_id": 136847,
-"begin": "1979-05",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -79142,7 +79142,7 @@
 },
 {
 "bangumi_id": 137235,
-"begin": "1991-08",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -83012,7 +83012,7 @@
 },
 {
 "bangumi_id": 144592,
-"begin": "2010-04",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -87212,7 +87212,7 @@
 },
 {
 "bangumi_id": 157897,
-"begin": "2009-06",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -87222,7 +87222,7 @@
 },
 {
 "bangumi_id": 157898,
-"begin": "2013-09",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -87312,7 +87312,7 @@
 },
 {
 "bangumi_id": 157973,
-"begin": "2011-11",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -87602,7 +87602,7 @@
 },
 {
 "bangumi_id": 158298,
-"begin": "2010-10",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90242,7 +90242,7 @@
 },
 {
 "bangumi_id": 166640,
-"begin": "2012-05",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90252,7 +90252,7 @@
 },
 {
 "bangumi_id": 166643,
-"begin": "2012-06",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90262,7 +90262,7 @@
 },
 {
 "bangumi_id": 166645,
-"begin": "2013-07",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90272,7 +90272,7 @@
 },
 {
 "bangumi_id": 166647,
-"begin": "2013-09",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90282,7 +90282,7 @@
 },
 {
 "bangumi_id": 166651,
-"begin": "2014-05",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90292,7 +90292,7 @@
 },
 {
 "bangumi_id": 166652,
-"begin": "2014-08",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90302,7 +90302,7 @@
 },
 {
 "bangumi_id": 166653,
-"begin": "2013-05",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90312,7 +90312,7 @@
 },
 {
 "bangumi_id": 166654,
-"begin": "2014-09",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -90322,7 +90322,7 @@
 },
 {
 "bangumi_id": 166655,
-"begin": "2013-05",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -97772,7 +97772,7 @@
 },
 {
 "bangumi_id": 185687,
-"begin": "2016-06",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -98802,7 +98802,7 @@
 },
 {
 "bangumi_id": 187757,
-"begin": "2016-05",
+"begin": "2016-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -102882,7 +102882,7 @@
 },
 {
 "bangumi_id": 198131,
-"begin": "1930-03",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 5826,
@@ -113122,7 +113122,7 @@
 },
 {
 "bangumi_id": 220053,
-"begin": "2003-06",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 10112,
@@ -118797,7 +118797,7 @@
 "conflict": false,
 "mal_id": 36999,
 "source": "both",
-"title_cn": "续·终物语",
+"title_cn": "续・终物语",
 "title_native": "続・終物語"
 },
 {
@@ -141432,7 +141432,7 @@
 },
 {
 "bangumi_id": 294329,
-"begin": "2016-10",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 51599,
@@ -141458,7 +141458,7 @@
 "mal_id": null,
 "source": "extlinker",
 "title_cn": "微笑的鱼",
-"title_native": "微笑的鱼"
+"title_native": "微笑的魚"
 },
 {
 "bangumi_id": 294426,
@@ -155982,7 +155982,7 @@
 },
 {
 "bangumi_id": 324275,
-"begin": "2005-09",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 5880,
@@ -156242,7 +156242,7 @@
 },
 {
 "bangumi_id": 324776,
-"begin": "2005-02",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 13513,
@@ -162663,7 +162663,7 @@
 },
 {
 "bangumi_id": 340852,
-"begin": "2009-08",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -182238,7 +182238,7 @@
 "conflict": false,
 "mal_id": 53671,
 "source": "both",
-"title_cn": "LoveLive！虹咲学园学园偶像同好会 NEXT SKY",
+"title_cn": "Love Live! 虹咲学园学园偶像同好会 NEXT SKY",
 "title_native": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 NEXT SKY"
 },
 {
@@ -185753,7 +185753,7 @@
 },
 {
 "bangumi_id": 419798,
-"begin": "2022-07",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -219763,12 +219763,12 @@
 },
 {
 "bangumi_id": 507527,
-"begin": null,
+"begin": "2026-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": 59637,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "火旺",
 "title_native": "火旺"
 },
 {
@@ -225543,7 +225543,7 @@
 },
 {
 "bangumi_id": 525559,
-"begin": "2022-05",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -227283,7 +227283,7 @@
 },
 {
 "bangumi_id": 529756,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 60555,
@@ -230223,7 +230223,7 @@
 },
 {
 "bangumi_id": 536696,
-"begin": "2014-04",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -230663,7 +230663,7 @@
 },
 {
 "bangumi_id": 537727,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 61015,
@@ -231748,7 +231748,7 @@
 "conflict": false,
 "mal_id": 61153,
 "source": "extlinker",
-"title_cn": "转生后的大圣女，极力隐瞒圣女的身分",
+"title_cn": "转生后的大圣女，极力隐瞒圣女的身份",
 "title_native": "転生した大聖女は、聖女であることをひた隠す"
 },
 {
@@ -232023,7 +232023,7 @@
 },
 {
 "bangumi_id": 543183,
-"begin": "2022-11",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -233253,7 +233253,7 @@
 },
 {
 "bangumi_id": 547036,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 61304,
@@ -233853,7 +233853,7 @@
 },
 {
 "bangumi_id": 548000,
-"begin": "2019-11",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": 58940,
@@ -234108,7 +234108,7 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": "常见副作用 第二季",
+"title_cn": "常见副作用",
 "title_native": "Common Side Effects Season 2"
 },
 {
@@ -236653,7 +236653,7 @@
 },
 {
 "bangumi_id": 554184,
-"begin": "2020-10",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -236733,7 +236733,7 @@
 },
 {
 "bangumi_id": 554231,
-"begin": "2016-06",
+"begin": null,
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -242433,7 +242433,7 @@
 },
 {
 "bangumi_id": 567936,
-"begin": null,
+"begin": "2026-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -248003,7 +248003,7 @@
 },
 {
 "bangumi_id": 584910,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 62483,
@@ -253449,7 +253449,7 @@
 "mal_id": null,
 "source": "extlinker",
 "title_cn": null,
-"title_native": "Marvel's Spidey and Iron Man: Avengers Team Up!"
+"title_native": "Marvel's Spidey and Iron Man: Avengers Team-Up!"
 },
 {
 "bangumi_id": 608961,
@@ -253563,7 +253563,7 @@
 },
 {
 "bangumi_id": 609634,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 62989,
@@ -256453,7 +256453,7 @@
 },
 {
 "bangumi_id": 618527,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -256623,7 +256623,7 @@
 },
 {
 "bangumi_id": 619074,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 63215,
@@ -260423,7 +260423,7 @@
 },
 {
 "bangumi_id": 627283,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 63476,
@@ -261568,7 +261568,7 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "米妮欢乐屋：星级宠物酒店",
 "title_native": "Minnie's Bow-Toons: Pet Hotel"
 },
 {
@@ -262359,7 +262359,7 @@
 "mal_id": null,
 "source": "extlinker",
 "title_cn": null,
-"title_native": "有兽焉第七季"
+"title_native": "有兽焉 第七季"
 },
 {
 "bangumi_id": 632816,
@@ -268533,13 +268533,13 @@
 },
 {
 "bangumi_id": 640673,
-"begin": null,
+"begin": "2027-04",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": "名侦探柯南 M30",
-"title_native": "名探偵コナン M30"
+"title_cn": "名侦探柯南 两个名侦探",
+"title_native": "名探偵コナン ふたりの名探偵"
 },
 {
 "bangumi_id": 640682,
@@ -280313,7 +280313,7 @@
 },
 {
 "bangumi_id": 658909,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 64374,
@@ -282278,7 +282278,7 @@
 "conflict": false,
 "mal_id": 64462,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "RE:BEL ROBOTICA",
 "title_native": "レベルロボチカ"
 },
 {
@@ -283043,7 +283043,7 @@
 },
 {
 "bangumi_id": 664283,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -283433,7 +283433,7 @@
 },
 {
 "bangumi_id": 664921,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": 64524,
@@ -285538,7 +285538,7 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": "魔物猎人妖子5 光影霸王之乱",
+"title_cn": "魔物猎人妖子5 光阴霸王之乱",
 "title_native": "魔物ハンター妖子5 光陰覇王の乱"
 },
 {
@@ -287496,7 +287496,7 @@
 "begin": "2003-06",
 "broadcast": null,
 "conflict": false,
-"mal_id": null,
+"mal_id": 33152,
 "source": "extlinker",
 "title_cn": null,
 "title_native": "名探偵コナン 町探検！動物マークをゲットせよ！"
@@ -287858,7 +287858,7 @@
 "conflict": false,
 "mal_id": null,
 "source": "extlinker",
-"title_cn": null,
+"title_cn": "我们这一家NEXT 新系列",
 "title_native": "あたしンちNEXT 新エピソード"
 },
 {
@@ -288103,7 +288103,7 @@
 },
 {
 "bangumi_id": 700276,
-"begin": null,
+"begin": "2027-01",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -289883,7 +289883,7 @@
 },
 {
 "bangumi_id": 709328,
-"begin": null,
+"begin": "2026-12",
 "broadcast": null,
 "conflict": false,
 "mal_id": null,
@@ -294750,5 +294750,495 @@
 "source": "extlinker",
 "title_cn": "愤怒的大地",
 "title_native": "怒りの大地"
+},
+{
+"bangumi_id": 734247,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "胡桃夹子",
+"title_native": "Barbie in the Nutcracker（2026）"
+},
+{
+"bangumi_id": 734266,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "25時、赤坂で"
+},
+{
+"bangumi_id": 734326,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "ファンたじっくプリキュア！"
+},
+{
+"bangumi_id": 734350,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "飞车闯埃及",
+"title_native": "Flåklypa - Fra Paris til pyramidene"
+},
+{
+"bangumi_id": 734527,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "異世界喰滅のサメ"
+},
+{
+"bangumi_id": 734539,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "海绵宝宝 第十八季",
+"title_native": "SpongeBob SquarePants (Season 18)"
+},
+{
+"bangumi_id": 734626,
+"begin": "2022-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "吾邻之邻亦吾邻",
+"title_native": "Les voisins de mes voisins sont mes voisins"
+},
+{
+"bangumi_id": 734677,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "宝可梦 地平线 新章",
+"title_native": "ポケットモンスター 新シーズン"
+},
+{
+"bangumi_id": 734991,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "KILLA"
+},
+{
+"bangumi_id": 735023,
+"begin": "2027-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～"
+},
+{
+"bangumi_id": 735049,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 35610,
+"source": "extlinker",
+"title_cn": "没有地图的冒险",
+"title_native": "地図のない冒険"
+},
+{
+"bangumi_id": 735108,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "海猫鸣泣之时 新作",
+"title_native": "うみねこのなく頃に 新作"
+},
+{
+"bangumi_id": 735151,
+"begin": "2027-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Kiff Season 3"
+},
+{
+"bangumi_id": 735153,
+"begin": "2026-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Chibiverse: The Doof That Ruined Christmas"
+},
+{
+"bangumi_id": 735154,
+"begin": "2023-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Pupstruction Season 1"
+},
+{
+"bangumi_id": 735155,
+"begin": "2024-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Pupstruction Season 2"
+},
+{
+"bangumi_id": 735156,
+"begin": "2026-10",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Pupstruction Season 3"
+},
+{
+"bangumi_id": 735157,
+"begin": "2024-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Ariel: Mermaid Tales"
+},
+{
+"bangumi_id": 735159,
+"begin": "2024-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Ariel"
+},
+{
+"bangumi_id": 735161,
+"begin": "2025-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Ariel Season 2"
+},
+{
+"bangumi_id": 735164,
+"begin": "2026-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Locker Diaries: Phineas and Ferb"
+},
+{
+"bangumi_id": 735165,
+"begin": "2025-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "RoboGobo"
+},
+{
+"bangumi_id": 735167,
+"begin": "2026-02",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "RoboGobo Season 2"
+},
+{
+"bangumi_id": 735169,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Dragon Striker Season 2"
+},
+{
+"bangumi_id": 735220,
+"begin": "2008-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "青果校园",
+"title_native": "青果校园"
+},
+{
+"bangumi_id": 735239,
+"begin": "2025-12",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "不被爱的",
+"title_native": "Le Mal-aimé"
+},
+{
+"bangumi_id": 735269,
+"begin": "2005-06",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "全金属狂潮 The Second Raid ActⅢ,Scene00",
+"title_native": "フルメタル・パニック！ The Second Raid ActⅢ,Scene00"
+},
+{
+"bangumi_id": 735338,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 38701,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "ああ／良い"
+},
+{
+"bangumi_id": 735340,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 38700,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "月夜＆オパール"
+},
+{
+"bangumi_id": 735342,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 38702,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "YA-NE-SEN a Go Go"
+},
+{
+"bangumi_id": 735356,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "归来的鬼太郎 百壹物语",
+"title_native": "帰ってきたゲゲゲの鬼太郎 百壱物語"
+},
+{
+"bangumi_id": 735361,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 33777,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "澱みの騒ぎ"
+},
+{
+"bangumi_id": 735363,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 34634,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "魚のいうことを聞く"
+},
+{
+"bangumi_id": 735369,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 42027,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "くじらの湯"
+},
+{
+"bangumi_id": 735390,
+"begin": "2010-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": 10628,
+"source": "extlinker",
+"title_cn": "魔法老师涅吉! 另一个世界Extra 魔法少女夕映♥",
+"title_native": "魔法先生ネギま! もうひとつの世界Extra 魔法少女ユエ♥"
+},
+{
+"bangumi_id": 735431,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "常青",
+"title_native": "エバーグリーン"
+},
+{
+"bangumi_id": 735432,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": 38867,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Noise"
+},
+{
+"bangumi_id": 735448,
+"begin": "2026-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "餐盘里的爱",
+"title_native": "Love on a Plate"
+},
+{
+"bangumi_id": 735467,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Lumi saadab meid"
+},
+{
+"bangumi_id": 735484,
+"begin": "2016-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": 32553,
+"source": "extlinker",
+"title_cn": "伪恋: OAD",
+"title_native": "ニセコイ: OAD"
+},
+{
+"bangumi_id": 735501,
+"begin": "2027-01",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "ねこねこ三国志"
+},
+{
+"bangumi_id": 735516,
+"begin": "2019-08",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "银魂×怪物弹珠 | 「联动动画」",
+"title_native": "銀魂×モンスト | 「コラボアニメ」"
+},
+{
+"bangumi_id": 735678,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "失声少女心想「她太过温柔」",
+"title_native": "声がだせない少女は「彼女が優しすぎる」と思っている"
+},
+{
+"bangumi_id": 735680,
+"begin": "2007-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "灼眼的夏娜 导演剪辑版",
+"title_native": "劇場版 灼眼のシャナ ディレクターズカット"
+},
+{
+"bangumi_id": 735683,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": "请永久指名我吧",
+"title_native": "永久指名おねがいします!"
+},
+{
+"bangumi_id": 735825,
+"begin": "2023-04",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "梦境记录者"
+},
+{
+"bangumi_id": 735856,
+"begin": null,
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "Kdo je nejmocnější"
+},
+{
+"bangumi_id": 735857,
+"begin": "1953-09",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "O kohoutkovi a slepičce"
+},
+{
+"bangumi_id": 735858,
+"begin": "1953-11",
+"broadcast": null,
+"conflict": false,
+"mal_id": null,
+"source": "extlinker",
+"title_cn": null,
+"title_native": "O makovém koláči"
 }
 ]
