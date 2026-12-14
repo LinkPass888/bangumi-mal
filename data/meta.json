@@ -1,8 +1,8 @@
 {
  "by_source": {
   "bangumi-data": 60,
-  "both": 8723,
-  "extlinker": 20741
+  "both": 8722,
+  "extlinker": 20868
  },
  "conflict_policy": "BangumiExtLinker wins; the rejected MAL id is kept in conflicts.json",
  "conflicts": 2,
@@ -11,14 +11,14 @@
   "seasons": "seasons/<year>/<MM>.json (MM = 01/04/07/10), listed in seasons/index.json",
   "sharded": "shards/<bangumi_id % 100>.json"
  },
- "generated_at": "2026-12-07T14:40:40Z",
- "no_mal_id": 13761,
- "pairs": 15763,
- "records": 29524,
+ "generated_at": "2026-12-14T20:25:29Z",
+ "no_mal_id": 13839,
+ "pairs": 15811,
+ "records": 29650,
  "seasons": 453,
  "sources": {
   "BangumiExtLinker": "https://github.com/Rhilip/BangumiExtLinker",
   "bangumi-data": "https://github.com/bangumi-data/bangumi-data"
  },
- "undated_rows": 5176
+ "undated_rows": 5186
 }
